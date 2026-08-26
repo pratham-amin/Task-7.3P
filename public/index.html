@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Live Poll</title>
+</head>
+
+<body>
+  <h1>Vote for Your Favorite Color</h1>
+  <button onclick="vote('red')">Red</button>
+  <button onclick="vote('blue')">Blue</button>
+  <button onclick="vote('green')">Green</button>
+
+  <h2>Results:</h2>
+  <div id="results">Waiting...</div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="scripts.js"></script>
+</body>
+
+</html>
